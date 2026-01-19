@@ -1,0 +1,99 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "testdata-reading-from-feature-file;verify-data-reading-from-json-file2",
+        "keyword": "Scenario",
+        "line": 21,
+        "name": "verify data reading from json file2",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 16,
+            "name": "I launch the browser",
+            "match": {
+              "location": "PlaywrightAutomationCode\\StepDefinition\\steps.ts:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3056380500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 17,
+            "name": "I Verify testdata reading from feature file2 \"Admin\", \"admin123\"",
+            "match": {
+              "location": "PlaywrightAutomationCode\\StepDefinition\\steps.ts:788"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 5039300200,
+              "error_message": "Error: function timed out, ensure the promise resolves within 5000 milliseconds\n    at Timeout.<anonymous> (C:\\Users\\user\\Desktop\\PlaywrightFramework\\node_modules\\@cucumber\\cucumber\\src\\time.ts:52:14)\n    at listOnTimeout (node:internal/timers:588:17)\n    at processTimers (node:internal/timers:523:7)"
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@method",
+            "line": 14
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "testdata-reading-from-feature-file;verify-data-reading-from-json-file2",
+        "keyword": "Scenario",
+        "line": 22,
+        "name": "verify data reading from json file2",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 16,
+            "name": "I launch the browser",
+            "match": {
+              "location": "PlaywrightAutomationCode\\StepDefinition\\steps.ts:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3022468199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 17,
+            "name": "I Verify testdata reading from feature file2 \"Admin2\", \"hello123\"",
+            "match": {
+              "location": "PlaywrightAutomationCode\\StepDefinition\\steps.ts:788"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 5032150299,
+              "error_message": "Error: function timed out, ensure the promise resolves within 5000 milliseconds\n    at Timeout.<anonymous> (C:\\Users\\user\\Desktop\\PlaywrightFramework\\node_modules\\@cucumber\\cucumber\\src\\time.ts:52:14)\n    at listOnTimeout (node:internal/timers:588:17)\n    at processTimers (node:internal/timers:523:7)"
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@method",
+            "line": 14
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "testdata-reading-from-feature-file",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Testdata reading from feature file",
+    "tags": [],
+    "uri": "PlaywrightAutomationCode\\FeatureFiles\\ReadingfromFeature.feature"
+  }
+]

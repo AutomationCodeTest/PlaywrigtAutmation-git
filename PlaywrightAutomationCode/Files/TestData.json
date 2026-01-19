@@ -1,0 +1,32 @@
+{
+ 
+"TestData1":{
+    "Name":"Durga",
+    "Email":"durga@gmail.com",
+    "Phone":"23232323232",
+    "Address":"vijayawada",
+    "Wikipedia":"Testing"
+},
+"TestData2":{
+    "Name":"Durga2",
+    "Email":"durga2@gmail.com",
+    "Phone":"8989898989",
+    "Address":"hyderabad",
+    "Wikipedia":"automation"
+
+},
+"TestData3":{
+    "Name":"bhavani",
+    "Email":"bhavani@gmail.com",
+    "Phone":"96565898977",
+    "Address":"bangalore",
+    "Wikipedia":"selenium"
+},
+"OrangeHrmcredentials":{
+
+    "Username":"Admin",
+    "Password":"admin123"
+
+}
+}
+
